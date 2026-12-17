@@ -5,6 +5,9 @@ Title: "EpisodeOfCare: EE VRIS Episode of Care"
 Description: "Episode of care profile for VRIS fertility treatment. Groups related encounters, procedures and observations within a longer treatment period. (ee Viljatusravi episood (näiteks doonorluse sündmus) ühendab ravitsükli piires toimuvad visiidid (Encounter), protseduurid ja vaatlused. NB! Tulevikus viidata Encounter-Episode teenusele!)"
 * ^status = #draft
 * status ^short = "(ee Siin on episoodi staatus, kohustuslik! planned | waitlist | active | onhold | finished | cancelled | entered-in-error)"
+* extension contains
+    ExtensionEEVRISRole named role 0..1
+* extension[role] ^short = "(ee Isiku roll juhtumis)"
 * identifier 0..*
 * identifier ^short = "(ee Episoodi identifikaator)"
 
