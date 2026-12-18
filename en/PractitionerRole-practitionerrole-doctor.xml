@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PractitionerRole xmlns="http://hl7.org/fhir">
+  <id value="practitionerrole-doctor"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <identifier>
+    <system value="https://fhir.ee/sid/pro/est/pho"/>
+    <value value="D99876"/>
+  </identifier>
+  <active value="true"/>
+  <period>
+    <start value="2008-01-01"/>
+  </period>
+  <practitioner>
+    <reference value="Practitioner/practitioner-doctor"/>
+  </practitioner>
+  <organization>
+    <reference value="Organization/organization-novavita1"/>
+  </organization>
+</PractitionerRole>

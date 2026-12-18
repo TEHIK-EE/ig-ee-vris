@@ -1,0 +1,22 @@
+{
+  "resourceType" : "PractitionerRole",
+  "id" : "practitionerrole-doctor",
+  "language" : "en",
+  "text" : {
+    "status" : "generated"
+  },
+  "identifier" : [{
+    "system" : "https://fhir.ee/sid/pro/est/pho",
+    "value" : "D99876"
+  }],
+  "active" : true,
+  "period" : {
+    "start" : "2008-01-01"
+  },
+  "practitioner" : {
+    "reference" : "Practitioner/practitioner-doctor"
+  },
+  "organization" : {
+    "reference" : "Organization/organization-novavita1"
+  }
+}

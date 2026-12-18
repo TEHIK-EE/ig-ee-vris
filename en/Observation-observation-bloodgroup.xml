@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="observation-bloodgroup"/>
+  <meta>
+    <profile value="https://fhir.ee/vris/StructureDefinition/ee-vris-observation-blood-group"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <status value="final"/>
+  <category>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+      <code value="laboratory"/>
+    </coding>
+  </category>
+  <code>
+    <coding>
+      <system value="http://loinc.org"/>
+      <code value="34530-6"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/patientDonorMale"/>
+    <display value="D-2024-001"/>
+  </subject>
+  <effectiveDateTime value="2024-06-10"/>
+  <note>
+    <text value="Veregrupp määratud enne."/>
+  </note>
+  <component>
+    <code>
+      <coding>
+        <system value="http://loinc.org"/>
+        <code value="57743-7"/>
+      </coding>
+    </code>
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="112149005"/>
+      </coding>
+    </valueCodeableConcept>
+  </component>
+  <component>
+    <code>
+      <coding>
+        <system value="http://loinc.org"/>
+        <code value="978-7"/>
+      </coding>
+    </code>
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="10828004"/>
+      </coding>
+    </valueCodeableConcept>
+  </component>
+</Observation>

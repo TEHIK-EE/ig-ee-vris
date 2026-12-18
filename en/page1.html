@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Diagram examples - VRIS - Viljatusravi infosüsteem v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/tehik.css" rel="stylesheet"/>
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"2"}
+    h3,h4,h5,h6{--heading-prefix:"2"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+<!-- Left logo - typically the publisher's logo - project or affiliate -->
+<div id="project-nav">
+  <a id="project-logo" no-external="true" href="https://www.tehik.ee">
+    <img height="70" src="assets/images/tehik-logo.png"/>
+  </a>
+</div>
+
+<!-- Right logo - for example the FHIR logo --><!-- Make sure you have authorization to use the FHIR logo --><!--
+  <div id="family-nav">
+    <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="70" alt="FHIR website" src="assets/images/fire.png"/> </a>
+  </div>
+-->
+<!-- search icon - if you want -->
+<div id="hl7-search">
+  <a id="hl7-search-lnk" no-external="true" href="search.html"><img alt="Search FHIR"
+      src="assets/images/search.png"/></a>
+</div>
+
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">VRIS - Viljatusravi infosüsteem</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - draft
+
+
+
+  Estonia
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R5/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Guidance
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="page1.html">Page1</a>
+      </li>
+      <li>
+        <a href="page2.html">Page2</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">About
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="downloads.html">Downloads</a>
+      </li>
+      <li>
+        <a href="contacts.html">Contacts</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="toc.html">Table of Contents</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Diagram examples</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">VRIS - Viljatusravi infosüsteem - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://fhir.ee/vris/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Diagram examples</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<h3 id="paragraph-1">Paragraph #1</h3>
+
+<h4 id="test-diagram">TEST diagram</h4>
+<p>Sample diagram using <a href="https://mermaid.js.org/">mermaid</a> syntax:</p>
+
+<pre><code class="language-mermaid">graph TD
+    ViljatusraviSaavNaine --&gt;|tuleb kliinikusse| SaabRavi
+    SaabRavi --&gt;|õnnestub| synnibLaps
+    SaabRavi --&gt;|ei õnnestu| teebUueTsykli
+</code></pre>
+
+<h4 id="plantuml-diagram">PlantUML diagram</h4>
+<p>Sample diagram using <a href="https://plantuml.com/">PlantUML</a> syntax.</p>
+
+<p>Generated from <code class="language-plaintext highlighter-rouge">input/images-source/sample.plantuml</code> file:
+&lt;?plantuml 1.2026.1?&gt;<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="STATE" height="569.469px" preserveAspectRatio="none" style="width:600px;height:569px;background:#FFFFFF;" version="1.1" viewBox="0 0 600 569" width="600.4683px" zoomAndPan="magnify"><defs xmlns=""></defs><g xmlns=""><!--cluster State3--><g class="cluster" data-qualified-name="State3" data-source-line="8" id="ent0002"><path d="M30.4253,234.2171 L345.011,234.2171 A14.3515,14.3515 0 0 1 359.3625,248.5686 L359.3625,258.6685 L16.0737,258.6685 L16.0737,248.5686 A14.3515,14.3515 0 0 1 30.4253,234.2171" fill="#F1F1F1"></path><rect fill="none" height="328.3632" rx="14.3515" ry="14.3515" style="stroke:#181818;stroke-width:0.5741;" width="343.2888" x="16.0737" y="234.2171"></rect><line style="stroke:#181818;stroke-width:0.5741;" x1="16.0737" x2="359.3625" y1="258.6685" y2="258.6685"></line><text fill="#000000" font-family="sans-serif" font-size="16.0737" lengthAdjust="spacing" textLength="52.7733" x="161.3315" y="249.1371">State3</text></g><ellipse cx="399.5468" cy="30.9993" fill="#222222" rx="11.4812" ry="11.4812" style="stroke:#222222;stroke-width:1.1481;"></ellipse><g><rect fill="#F1F1F1" height="57.4061" rx="14.3515" ry="14.3515" style="stroke:#181818;stroke-width:0.5741;" width="75.7358" x="431.6942" y="4.5925"></rect><line style="stroke:#181818;stroke-width:0.5741;" x1="431.6942" x2="507.43" y1="34.7845" y2="34.7845"></line><text fill="#000000" font-family="sans-serif" font-size="16.0737" lengthAdjust="spacing" textLength="52.7733" x="443.1755" y="25.2531">State1</text></g><g><rect fill="#F1F1F1" height="57.4061" rx="14.3515" ry="14.3515" style="stroke:#181818;stroke-width:0.5741;" width="75.7358" x="380.0287" y="125.1454"></rect><line style="stroke:#181818;stroke-width:0.5741;" x1="380.0287" x2="455.7645" y1="155.3375" y2="155.3375"></line><text fill="#000000" font-family="sans-serif" font-size="16.0737" lengthAdjust="spacing" textLength="52.7733" x="391.5099" y="145.806">State2</text></g><ellipse cx="386.9174" cy="393.2321" fill="none" rx="12.6294" ry="12.6294" style="stroke:#222222;stroke-width:1.1481;"></ellipse><ellipse cx="386.9174" cy="393.2321" fill="#222222" rx="6.8887" ry="6.8887" style="stroke:#222222;stroke-width:1.1481;"></ellipse><g><rect fill="#F1F1F1" height="76.4219" rx="14.3515" ry="14.3515" style="stroke:#181818;stroke-width:0.5741;" width="227.5257" x="25.2587" y="355.9181"></rect><line style="stroke:#181818;stroke-width:0.5741;" x1="25.2587" x2="252.7844" y1="404.821" y2="404.821"></line><text fill="#000000" font-family="sans-serif" font-size="16.0737" lengthAdjust="spacing" textLength="204.5632" x="36.7399" y="376.5787">Accumulate Enough Data</text><text fill="#000000" font-family="sans-serif" font-size="16.0737" lengthAdjust="spacing" textLength="139.3658" x="36.7399" y="395.2895">Long State Name</text><text fill="#000000" font-family="sans-serif" font-size="13.7775" lengthAdjust="spacing" textLength="69.0354" x="30.9993" y="423.3502">Just a test</text></g><ellipse cx="103.3311" cy="276.6976" fill="#222222" rx="11.4812" ry="11.4812" style="stroke:#222222;stroke-width:1.1481;"></ellipse><g><rect fill="#F1F1F1" height="57.4061" rx="14.3515" ry="14.3515" style="stroke:#181818;stroke-width:0.5741;" width="122.9523" x="77.4983" y="495.9891"></rect><line style="stroke:#181818;stroke-width:0.5741;" x1="77.4983" x2="200.4506" y1="526.1812" y2="526.1812"></line><text fill="#000000" font-family="sans-serif" font-size="16.0737" lengthAdjust="spacing" textLength="99.9899" x="88.9795" y="516.6497">ProcessData</text></g><g class="link" data-entity-1="ent0002" data-entity-2="ent0003" data-link-type="dependency" id="lnk4"><polygon fill="#181818" points="431.6193,33.2956,421.2862,28.7031,425.8787,33.2956,421.2862,37.8881,431.6193,33.2956" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M411.037,33.2956 C417.8978,33.2956 417.8698,33.2956 424.7306,33.2956" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0005" data-link-type="dependency" id="lnk6"><polygon fill="#181818" points="413.5427,125.0473,417.4095,114.4213,413.1456,119.3204,408.2465,115.0566,413.5427,125.0473" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M433.2123,62.0451 C427.4841,68.1689 422.3704,75.1118 419.0649,82.6649 C413.3119,95.8106 412.142,104.8453 413.0662,118.1751" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="81.843" x="421.3611" y="98.8154">Succeeded</text></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0007" data-link-type="dependency" id="lnk8"><polygon fill="#181818" points="399.6472,383.0428,410.5131,379.9129,404.0427,379.3504,404.6052,372.88,399.6472,383.0428" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M494.6823,62.3385 C498.9923,68.6208 502.8323,75.5486 505.1741,82.6649 C523.38,137.9881 593.1113,42.2103 475.3229,292.7714 C457.1364,331.458 424.6972,361.9999 404.9218,378.6119" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="59.4619" x="517.8035" y="219.3683">Aborted</text></g><g class="link" data-entity-1="ent0005" data-entity-2="ent0002" data-link-type="dependency" id="lnk9"><polygon fill="#181818" points="297.0708,234.1155,306.736,228.2462,300.3445,229.3998,299.1909,223.0083,297.0708,234.1155" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M380.0115,169.2753 C361.709,177.3875 340.2101,188.8195 323.7707,203.2178 C318.6733,207.6822 313.8307,212.7524 309.301,218.0989 C307.0362,220.7721 304.8496,223.5145 302.7486,226.2847 C301.698,227.6698 300.6689,229.0618 299.662,230.4557 C299.1586,231.1527 298.6607,231.8501 298.1685,232.5473 C297.9225,232.8959 297.6778,233.2445 297.4346,233.5929 C297.313,233.7671 301.1202,228.2825 300.9993,228.4567" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="81.843" x="326.0669" y="219.3683">Succeeded</text></g><g class="link" data-entity-1="ent0005" data-entity-2="ent0007" data-link-type="dependency" id="lnk10"><polygon fill="#181818" points="388.7384,380.5843,394.7496,371.0067,389.5524,374.9017,385.6574,369.7044,388.7384,380.5843" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M414.8848,182.6217 C413.4342,195.516 411.6342,211.0673 409.8799,225.0321 C402.5697,283.2245 393.7259,345.7639 389.7152,373.7651" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="59.4619" x="409.8799" y="284.2372">Aborted</text></g><g class="link" data-entity-1="ent0011" data-entity-2="ent0003" data-link-type="dependency" id="lnk12"><polygon fill="#181818" points="117.0789,355.7135,116.8322,344.4085,114.6335,350.5198,108.5223,348.321,117.0789,355.7135" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M103.336,293.1001 C103.655,304.4383 104.8959,321.2393 109.0717,335.2519 C111.1087,342.0876 111.0166,342.8377 114.1445,349.481" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0003" data-link-type="dependency" id="lnk13"><polygon fill="#181818" points="252.603,405.2461,263.5445,408.1007,258.2675,404.3144,262.0538,399.0375,252.603,405.2461" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M252.603,383.5144 C265.1514,385.5783 273.2533,389.2002 273.2533,394.3802 C273.2533,399.5603 271.9488,402.0642 259.4004,404.1281" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="72.9372" x="275.5495" y="399.6236">New Data</text></g><g class="link" data-entity-1="ent0003" data-entity-2="ent0014" data-link-type="dependency" id="lnk15"><polygon fill="#181818" points="138.9229,495.6975,143.5154,485.3644,138.9229,489.9569,134.3304,485.3644,138.9229,495.6975" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M138.9229,432.8999 C138.9229,452.9735 138.9229,470.4124 138.9229,488.8088" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="96.7978" x="141.2191" y="469.6591">Enough Data</text></g><g class="link" data-entity-1="ent0002" data-entity-2="ent0002" data-link-type="dependency" id="lnk16"><polygon fill="#181818" points="281.5811,285.3768,289.5436,293.4057,286.9305,287.4598,292.8764,284.8466,281.5811,285.3768" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M281.5811,272.611 C291.2237,268.8563 301.9563,270.9839 301.9563,278.9939 C301.9563,287.0038 297.643,291.631 288.0004,287.8764" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="44.6821" x="304.2526" y="284.2372">Failed</text></g><g class="link" data-entity-1="ent0002" data-entity-2="ent0007" data-link-type="dependency" id="lnk17"><polygon fill="#181818" points="382.4688,380.277,382.6183,368.9703,380.2069,375.0008,374.1764,372.5894,382.4688,380.277" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M359.5174,353.5722 C361.0984,354.287 362.5799,355.0674 363.955,355.9181 C372.8818,361.4406 376.1427,365.5207 379.7545,373.9455" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="184.5294" x="134.3304" y="329.5881">Succeeded / Save Result</text></g><g class="link" data-entity-1="ent0002" data-entity-2="ent0007" data-link-type="dependency" id="lnk18"><polygon fill="#181818" points="380.0005,380.2751,378.8905,369.022,377.1653,375.2835,370.9039,373.5583,380.0005,380.2751" style="stroke:#181818;stroke-width:1.1481;"></polygon><path d="M359.4686,350.399 C359.9393,350.968 360.4185,351.5509 360.907,352.1485 C361.8838,353.3437 362.8977,354.5978 363.955,355.9181 C370.0406,363.5181 372.3791,366.8567 376.5983,374.2851" fill="none" style="stroke:#181818;stroke-width:1.1481;"></path><text fill="#000000" font-family="sans-serif" font-size="14.9256" lengthAdjust="spacing" textLength="59.4619" x="347.8813" y="329.5881">Aborted</text></g></g></svg></p>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.tehik.ee">TEHIK</a>.  
+          Package ee.fhir.vris#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R5/">FHIR 5.0.0</a>.
+          Generated 
+  <span title="2026-12-18 08:42:00 +0000">
+    2026-12-18
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

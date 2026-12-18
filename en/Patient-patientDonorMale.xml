@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="patientDonorMale"/>
+  <meta>
+    <profile value="https://fhir.ee/vris/StructureDefinition/ee-vris-donor"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <extension url="https://fhir.ee/vris/StructureDefinition/ee-vris-role">
+    <valueCodeableConcept>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="TODO"/>
+        <display value="Non-partner donor"/>
+      </coding>
+    </valueCodeableConcept>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/patient-birthPlace">
+    <valueAddress>
+      <city value="Tartu"/>
+      <country value="EE"/>
+    </valueAddress>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/patient-nationality">
+    <extension url="code">
+      <valueCodeableConcept>
+        <coding>
+          <system value="urn:iso:std:iso:3166"/>
+          <code value="EE"/>
+          <display value="Estonia"/>
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+  </extension>
+  <identifier>
+    <type>
+      <coding>
+        <code value="DR"/>
+      </coding>
+    </type>
+    <system value="https://fhir.ee/sid/pid/est/ni"/>
+    <value value="38301105216"/>
+  </identifier>
+  <identifier>
+    <system value="https://fhir.ee/sid/pid/est/ppn"/>
+    <value value="K0307337"/>
+    <period>
+      <end value="2023-12-28"/>
+    </period>
+    <assigner>
+      <display value="Estonian Police and Board Agency"/>
+    </assigner>
+  </identifier>
+  <active value="true"/>
+  <name>
+    <use value="official"/>
+    <family value="Mister"/>
+    <given value="Ygrek"/>
+  </name>
+  <gender value="male"/>
+  <birthDate value="1983-01-11">
+    <extension url="https://fhir.ee/base/StructureDefinition/ee-patient-age">
+      <valueAge>
+        <value value="42"/>
+        <unit value="a"/>
+        <system value="http://unitsofmeasure.org"/>
+        <code value="a"/>
+      </valueAge>
+    </extension>
+  </birthDate>
+  <address>
+    <use value="home"/>
+    <country value="EE"/>
+  </address>
+</Patient>

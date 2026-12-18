@@ -1,0 +1,42 @@
+{
+  "resourceType" : "Patient",
+  "id" : "patientChild1",
+  "meta" : {
+    "profile" : ["https://fhir.ee/vris/StructureDefinition/ee-vris-patient-child"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "generated"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+    "valueAddress" : {
+      "city" : "Tallinn",
+      "country" : "EE"
+    }
+  }],
+  "identifier" : [{
+    "system" : "https://fhir.ee/sid/pid/est/ni",
+    "value" : "60506120123"
+  }],
+  "active" : true,
+  "name" : [{
+    "use" : "official",
+    "family" : "Beebi",
+    "given" : ["Laps"]
+  }],
+  "gender" : "female",
+  "birthDate" : "2026-05-12",
+  "address" : [{
+    "use" : "home",
+    "text" : "Tallinn, Eesti",
+    "city" : "Tallinn",
+    "country" : "EE"
+  }],
+  "link" : [{
+    "other" : {
+      "reference" : "Patient/patientFemale"
+    },
+    "type" : "seealso"
+  }]
+}
