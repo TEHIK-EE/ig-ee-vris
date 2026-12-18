@@ -109,6 +109,7 @@ Alias: $vris-episode-type-CS = https://fhir.ee/CodeSystem/vris-episoodi-tyyp
 Alias: $stim-CS = https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp
 Alias: $reasons = https://fhir.ee/CodeSystem/vris-pohjused
 
+Alias: $dar = http://terminology.hl7.org/CodeSystem/data-absent-reason
 
 // ===== Väljakommenteeritud =====
 // Alias: $fertility-cryopreservation-date = ee-vris-cryopreservation-date

@@ -22,12 +22,14 @@ Description: "Captures ovarian stimulation protocol details for fertility treatm
 * note 0..*
 * component.code from $vris-stim-component (required)
 * component.code ^short = "(ee Stimulatsiooniprotokolli komponendi tüüp)"
-* component.value[x] 1..1
+* component.value[x] 0..1
+* component.value[x] ^short = "(ee Väärtus. Kui väärtus on teadmata, jäetakse tühjaks ja täidetakse component.dataAbsentReason)"
+* component.dataAbsentReason ^short = "(ee Teadmata väärtuse põhjus, nt unknown / asked-unknown. Lubatud ainult Jah/Ei ja kuupäeva komponentidel, vt vris-stim-4)"
 * component ^slicing.discriminator.type = #value
 * component ^slicing.discriminator.path = "code"
 * component ^slicing.rules = #open
 * component contains
-    ovarianStimulation 1..1 and
+    ovarianStimulation 0..1 and
     preStimulationTreatment 0..1 and
     preStimulationTreatmentMethod 0..* and
     lhSuppression 0..1 and
@@ -85,18 +87,18 @@ Description: "Captures ovarian stimulation protocol details for fertility treatm
 
 * component[lutealPhaseSupport] ^short = "(ee Luteaalfaasi toetus Jah/Ei)"
 * component[lutealPhaseSupport].code = $stim-CS#luteal-phase-support
-* component[lutealPhaseSupport].value[x] 1..1
+* component[lutealPhaseSupport].value[x] 0..1
 * component[lutealPhaseSupport].value[x] only boolean
 
 * component[lutealPhaseSupportMethod] ^short = "(ee Luteaalfaasi toetuse meetod. Mitu valikut lubatud.)"
 * component[lutealPhaseSupportMethod].code = $stim-CS#luteal-phase-support-method
-* component[lutealPhaseSupportMethod].value[x] 1..1
+* component[lutealPhaseSupportMethod].value[x] 0..1
 * component[lutealPhaseSupportMethod].value[x] only CodeableConcept
 * component[lutealPhaseSupportMethod].valueCodeableConcept from $vris-luteal-phase-support-VS (required)
 
 * component[previousTreatmentContinuedUntil] ^short = "(ee Eelnev ravi jätkus kuni)"
 * component[previousTreatmentContinuedUntil].code = $stim-CS#previous-treatment-continued-until
-* component[previousTreatmentContinuedUntil].value[x] 1..1
+* component[previousTreatmentContinuedUntil].value[x] 0..1
 * component[previousTreatmentContinuedUntil].value[x] only dateTime
 
 * bodySite 0..0
@@ -112,22 +114,7 @@ Description: "Captures ovarian stimulation protocol details for fertility treatm
 * referenceRange 0..0
 * hasMember 0..0
 
-* obeys vris-stim-1 and vris-stim-2 and vris-stim-3
-
-Invariant: vris-stim-1
-Description: "If ovarian stimulation = false, pre-stimulation treatment, LH suppression and gonadotropin data must not be present. (ee Kui munasarjade stimulatsioon = ei, ei tohi täita stimulatsioonieelse ravi, LH supressiooni ega gonadotropiini andmeid.)"
-Severity: #error
-Expression: "component.where(code.coding.code = 'ovarian-stimulation').value.ofType(boolean) = false implies component.where(code.coding.code in ('pre-stimulation-treatment' | 'pre-stimulation-treatment-method' | 'lh-suppression' | 'lh-suppression-method' | 'gonadotropin-use')).empty()"
-
-Invariant: vris-stim-2
-Description: "A method component may only be present when its corresponding yes/no component is true. (ee Meetodi komponenti tohib täita ainult siis, kui vastav Jah/Ei komponent on true.)"
-Severity: #error
-Expression: "(component.where(code.coding.code = 'pre-stimulation-treatment-method').exists() implies component.where(code.coding.code = 'pre-stimulation-treatment').value.ofType(boolean) = true) and (component.where(code.coding.code = 'lh-suppression-method').exists() implies component.where(code.coding.code = 'lh-suppression').value.ofType(boolean) = true) and (component.where(code.coding.code = 'final-oocyte-maturation-trigger-method').exists() implies component.where(code.coding.code = 'final-oocyte-maturation-trigger').value.ofType(boolean) = true) and (component.where(code.coding.code = 'luteal-phase-support-method').exists() implies component.where(code.coding.code = 'luteal-phase-support').value.ofType(boolean) = true)"
-
-Invariant: vris-stim-3
-Description: "The same method value must not be repeated within a component slice. (ee Sama meetodi väärtust ei tohi komponendi lõikes korrata.)"
-Severity: #error
-Expression: "component.where(value is CodeableConcept).select(code.coding.code.first() & '|' & value.coding.code.first()).isDistinct()"
+* obeys vris-stim-1 and vris-stim-2 and vris-stim-3 and vris-stim-4
 
 
 
