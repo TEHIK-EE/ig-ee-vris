@@ -1,0 +1,17 @@
+{
+  "resourceType" : "Organization",
+  "id" : "organization-novavita1",
+  "meta" : {
+    "profile" : ["https://fhir.ee/base/StructureDefinition/ee-organization"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "generated"
+  },
+  "identifier" : [{
+    "system" : "https://fhir.ee/sid/org/est/br",
+    "value" : "10285009"
+  }],
+  "active" : true,
+  "name" : "Nova Vita Kliinik AS"
+}

@@ -1,0 +1,187 @@
+{
+  "resourceType" : "Observation",
+  "id" : "observation-stimulation-protocol1",
+  "meta" : {
+    "profile" : ["https://fhir.ee/vris/StructureDefinition/ee-vris-observation-stimulation-protocol"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation observation-stimulation-protocol1</b></p><a name=\"observation-stimulation-protocol1\"> </a><a name=\"hcobservation-stimulation-protocol1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-ee-vris-observation-stimulation-protocol.html\">Observation: EE VRIS Ovarian Stimulation Protocol</a></p></div><p><b>identifier</b>: STIM-2025-0042</p><p><b>basedOn</b>: <a href=\"CarePlan-carePlanIvfCycle2025.html\">CarePlan IVF tsükkel #1 Märts 2025</a></p><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category procedure}\">Procedure</span></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 732970000}\">Controlled ovarian stimulation</span></p><p><b>subject</b>: <a href=\"Patient-patientFemale.html\">Leena Lööve (official) Female, DoB: 1983-01-11 ( https://fhir.ee/sid/pid/est/ni#38301105216)</a></p><p><b>effective</b>: 2025-03-15 09:30:00+0200</p><p><b>performer</b>: <a href=\"PractitionerRole-practitionerrole-doctor.html\">Toktor Arst (https://fhir.ee/sid/pid/est/ni#38201010015) at Nova Vita Kliinik AS (https://fhir.ee/sid/org/est/br#10285009) (https://fhir.ee/sid/pro/est/pho#D99876)</a></p><p><b>note</b>: By PractitionerRole/practitionerrole-doctor @2025-03-15 09:45:00+0200</p><blockquote><div><p>Antagonistprotokoll. Luteaalfaasi toetuse andmed puuduvad, patsient jätkas ravi teises asutuses.</p>\n</div></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp ovarian-stimulation}\">ovarian-stimulation</span></p><p><b>value</b>: true</p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp pre-stimulation-treatment}\">pre-stimulation-treatment</span></p><p><b>value</b>: true</p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp pre-stimulation-treatment-method}\">pre-stimulation-treatment-method</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 126172005}\">Estradiol</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp lh-suppression}\">lh-suppression</span></p><p><b>value</b>: true</p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp lh-suppression-method}\">lh-suppression-method</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 395962005}\">Gonadotropin releasing hormone receptor antagonist</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp lh-suppression-method}\">lh-suppression-method</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 395915003}\">Triptorelin</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp gonadotropin-use}\">gonadotropin-use</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 395862009}\">Follitropin alfa</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp final-oocyte-maturation-trigger}\">final-oocyte-maturation-trigger</span></p><p><b>value</b>: true</p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp final-oocyte-maturation-trigger-method}\">final-oocyte-maturation-trigger-method</span></p><p><b>value</b>: <span title=\"Codes:{http://snomed.info/sct 59433001}\">Human chorionic gonadotropin</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp luteal-phase-support}\">luteal-phase-support</span></p><p><b>dataAbsentReason</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/data-absent-reason asked-unknown}\">Asked But Unknown</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp previous-treatment-continued-until}\">previous-treatment-continued-until</span></p><p><b>dataAbsentReason</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/data-absent-reason unknown}\">Unknown</span></p></blockquote></div>"
+  },
+  "identifier" : [{
+    "value" : "STIM-2025-0042"
+  }],
+  "basedOn" : [{
+    "reference" : "CarePlan/carePlanIvfCycle2025"
+  }],
+  "status" : "final",
+  "category" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
+      "code" : "procedure",
+      "display" : "Procedure"
+    }]
+  }],
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "732970000",
+      "display" : "Controlled ovarian stimulation"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/patientFemale"
+  },
+  "effectiveDateTime" : "2025-03-15T09:30:00+02:00",
+  "performer" : [{
+    "reference" : "PractitionerRole/practitionerrole-doctor"
+  }],
+  "note" : [{
+    "authorReference" : {
+      "reference" : "PractitionerRole/practitionerrole-doctor"
+    },
+    "time" : "2025-03-15T09:45:00+02:00",
+    "text" : "Antagonistprotokoll. Luteaalfaasi toetuse andmed puuduvad, patsient jätkas ravi teises asutuses."
+  }],
+  "component" : [{
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "ovarian-stimulation"
+      }]
+    },
+    "valueBoolean" : true
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "pre-stimulation-treatment"
+      }]
+    },
+    "valueBoolean" : true
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "pre-stimulation-treatment-method"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "126172005",
+        "display" : "Estradiol"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "lh-suppression"
+      }]
+    },
+    "valueBoolean" : true
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "lh-suppression-method"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "395962005",
+        "display" : "Gonadotropin releasing hormone receptor antagonist"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "lh-suppression-method"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "395915003",
+        "display" : "Triptorelin"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "gonadotropin-use"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "395862009",
+        "display" : "Follitropin alfa"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "final-oocyte-maturation-trigger"
+      }]
+    },
+    "valueBoolean" : true
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "final-oocyte-maturation-trigger-method"
+      }]
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "59433001",
+        "display" : "Human chorionic gonadotropin"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "luteal-phase-support"
+      }]
+    },
+    "dataAbsentReason" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+        "code" : "asked-unknown",
+        "display" : "Asked But Unknown"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "coding" : [{
+        "system" : "https://fhir.ee/CodeSystem/vris-stimulatsiooni-komponendi-tyyp",
+        "code" : "previous-treatment-continued-until"
+      }]
+    },
+    "dataAbsentReason" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+        "code" : "unknown",
+        "display" : "Unknown"
+      }]
+    }
+  }]
+}
