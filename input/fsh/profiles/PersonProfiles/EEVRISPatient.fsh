@@ -1,4 +1,4 @@
-Profile: EEVRISPatient
+/*Profile: EEVRISPatient
 Parent: Patient
 Id: ee-vris-patient-universal
 Title: "Patient: EE VRIS Patient"
@@ -49,3 +49,4 @@ Invariant: vris-patient-1
 Description: "At least one link (verified or unknown) must be present"
 Severity: #error
 Expression: "link.exists()"
+*/

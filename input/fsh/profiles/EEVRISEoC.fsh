@@ -7,7 +7,7 @@ Description: "Episode of care profile for VRIS fertility treatment. Groups relat
 * status ^short = "(ee Siin on episoodi staatus, kohustuslik! planned | waitlist | active | onhold | finished | cancelled | entered-in-error)"
 * extension contains
     ExtensionEEVRISRole named role 0..1
-* extension[role] ^short = "(ee Isiku roll juhtumis)"
+* extension[role] ^short = "(ee Isiku roll juhtumis. NB! Loend on PUUDU.)"
 * identifier 0..*
 * identifier ^short = "(ee Episoodi identifikaator)"
 

@@ -1,4 +1,4 @@
-Instance: EEVRISPatientObservations
+/*Instance: EEVRISPatientObservations
 InstanceOf: OperationDefinition
 Usage: #definition
 Title: "$patient-observations operation"
@@ -85,3 +85,4 @@ Description: "TEST Custom operation to retrieve all Observation resources for a 
 * parameter[=].max = "1"
 * parameter[=].documentation = "Bundle of type 'searchset' containing all matching Observation resources. Empty Bundle if patient has no observations."
 * parameter[=].type = #Bundle
+*/
